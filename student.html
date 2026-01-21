@@ -1,0 +1,13 @@
+<script>
+if(sessionStorage.getItem("role")!=="student"){
+    window.location.href="login.html";
+}
+</script>
+<button onclick="logout()">Logout</button>
+
+<script>
+function logout(){
+    sessionStorage.clear();
+    window.location.href="login.html";
+}
+</script>

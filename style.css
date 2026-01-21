@@ -1,0 +1,294 @@
+body{
+    margin:0;
+    font-family: Arial;
+}
+
+header {
+    background: #00264d;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+/* Links */
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+/* Dropdown container */
+.dropdown {
+    position: relative;
+}
+
+/* Login link */
+.login {
+    color: #ffcc00;
+    font-weight: bold;
+}
+
+/* Dropdown menu */
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: white;
+    min-width: 160px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    border-radius: 4px;
+    z-index: 1000;
+}
+
+/* Dropdown links */
+.dropdown-menu a {
+    display: block;
+    padding: 10px;
+    color: #00264d;
+    text-align: left;
+}
+
+/* Hover effect */
+.dropdown-menu a:hover {
+    background: #f2f2f2;
+}
+
+/* Show dropdown on hover */
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+/* Student & Teacher colors */
+.student {
+    color: #007bff;
+}
+
+.teacher {
+    color: #28a745;
+}
+
+
+
+
+.hero{
+    background:#0059b3;
+    height:350px;
+    color:white;
+    text-align:center;
+    padding-top:120px;
+}
+
+button {
+    padding: 12px 25px;
+    border: none;
+    background: red;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s; /* This makes the hover effect smoother */
+}
+
+button:hover {
+    background: darkred;
+}
+
+button:hover{
+    background:darkred;
+}
+.hero{
+    background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+    url('slider-campus-.jpg');
+    background-size:cover;
+    background-position:center;
+    height:450px;
+    color:white;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+.apply-form{
+    width:40%;
+    margin:40px auto;
+    display:flex;
+    flex-direction:column;
+}
+
+.apply-form input,
+.apply-form select,
+.apply-form textarea{
+    padding:10px;
+    margin:10px 0;
+    font-size:16px;
+}
+
+.apply-form button{
+    background:green;}
+
+.apply-btn {
+    background: green;
+    color: white;
+    /* Add this at the end of style.css */}
+.apply-page {
+    background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+    url('slider-campus-life.jpg'); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.apply-form {
+
+    background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+    url('slider-campus-life.jpg'); 
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 20px rgba(0,0,0,0.5);
+    margin-bottom: 50px; /* Gives some space at the bottom */
+}
+
+   *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f3f2ef;
+}
+
+/* CENTER CONTAINER */
+.li-container{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* CARD */
+.li-card{
+    width:380px;
+    background:white;
+    padding:30px;
+    border-radius:8px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.15);
+}
+
+.li-card h2{
+    margin-bottom:20px;
+    font-size:28px;
+}
+
+/* SSO BUTTONS */
+.sso-btn{
+    width:100%;
+    padding:12px;
+    margin:6px 0;
+    border-radius:25px;
+    border:1px solid #999;
+    background:white;
+    cursor:pointer;
+    font-size:14px;
+}
+
+.sso-btn:hover{
+    background:#f3f2ef;
+}
+
+/* DIVIDER */
+.divider{
+    text-align:center;
+    margin:15px 0;
+    position:relative;
+}
+
+.divider span{
+    background:white;
+    padding:0 10px;
+    color:#666;
+}
+
+.divider::before{
+    content:"";
+    position:absolute;
+    left:0;
+    right:0;
+    top:50%;
+    height:1px;
+    background:#ccc;
+    z-index:-1;
+}
+
+/* FORM */
+.li-card select,
+.li-card input{
+    width:100%;
+    padding:12px;
+    margin:8px 0;
+    border:1px solid #ccc;
+    border-radius:4px;
+    font-size:14px;
+}
+
+/* PASSWORD */
+.password-box{
+    position:relative;
+}
+
+.password-box span{
+    position:absolute;
+    right:10px;
+    top:14px;
+    color:#0a66c2;
+    cursor:pointer;
+    font-size:13px;
+}
+
+/* LINKS */
+.forgot{
+    display:block;
+    margin:10px 0;
+    color:#0a66c2;
+    font-size:14px;
+    text-decoration:none;
+}
+
+.forgot:hover{
+    text-decoration:underline;
+}
+
+/* REMEMBER */
+.remember{
+    font-size:14px;
+}
+
+/* LOGIN BUTTON */
+.login-btn{
+    width:100%;
+    margin-top:15px;
+    padding:14px;
+    background:#0a66c2;
+    color:white;
+    border:none;
+    border-radius:25px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.login-btn:hover{
+    background:#004182;
+}

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Admin Panel</title>
+
+<!-- ✅ ADMIN AUTH CHECK -->
+<script>
+if (sessionStorage.getItem("role") !== "admin") {
+    window.location.href = "login.html";
+}
+</script>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background: #f4f6f8;
+}
+h2{
+    margin-bottom: 10px;
+}
+button{
+    padding: 8px 14px;
+    background: #00264d;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+button:hover{
+    background: #004080;
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: white;
+}
+th, td{
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+th{
+    background: #00264d;
+    color: white;
+}
+.empty{
+    text-align: center;
+    color: #777;
+}
+</style>
+</head>
+
+<body>
+
+<!-- LOGOUT -->
+<button onclick="logout()">Logout</button>
+
+<h2>📋 All Admission Applications</h2>
+
+<table>
+<thead>
+<tr>
+    <th>Name</th>
+    <th>Email</th>
+    <th>Mobile</th>
+    <th>Course</th>
+    <th>Address</th>
+    <th>Date</th>
+</tr>
+</thead>
+
+<tbody id="tableData"></tbody>
+</table>
+
+<script>
+// 🔓 LOGOUT
+function logout(){
+    sessionStorage.clear();
+    window.location.href = "login.html";
+}
+
+// 📦 READ ADMISSION DATA
+let applications = JSON.parse(localStorage.getItem("applications")) || [];
+let table = document.getElementById("tableData");
+
+// ❌ NO DATA CASE
+if(applications.length === 0){
+    table.innerHTML = `
+      <tr>
+        <td colspan="6" class="empty">No admission forms submitted yet ❌</td>
+      </tr>`;
+}
+
+// ✅ SHOW DATA
+applications.forEach(app => {
+    table.innerHTML += `
+    <tr>
+        <td>${app.name}</td>
+        <td>${app.email}</td>
+        <td>${app.mobile}</td>
+        <td>${app.course}</td>
+        <td>${app.address}</td>
+        <td>${app.date}</td>
+    </tr>
+    `;
+});
+</script>
+
+</body>
+</html>

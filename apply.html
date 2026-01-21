@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Apply Now</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    
+
+<header>
+    <h2>SIRT COLLAGE BHOPAL</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="academics.html">Academics</a>
+        <a href="faculty.html">Faculty</a>
+        <a href="apply.html">Apply</a>
+        <a href="events.html">Events</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="apply-bg">
+    <body background="slider-campus-life.jpg">
+
+
+<h2 class="form-title" style="text-align: center; color: white;">
+    Admission Form
+</h2>
+
+
+<div class="form-box">
+
+<form class="apply-form" id="admissionForm">
+
+    <input type="text" id="name" placeholder="Full Name" required>
+
+    <input type="email" id="email" placeholder="Email" required>
+
+    <input type="text" id="mobile" placeholder="Mobile Number"
+           pattern="[0-9]{10}" title="Enter 10 digit number" required>
+
+    <select id="course" required>
+        <option value="">Select Course</option>
+        <option>B.Tech</option>
+        <option>BCA</option>
+        <option>MCA</option>
+        <option>MBA</option>
+    </select>
+
+    <textarea id="address" placeholder="Address" required></textarea>
+
+    <button type="submit" class="apply-btn">
+        Submit Application
+    </button>
+
+</form>
+
+</div>
+</section>
+
+<script>
+document.getElementById("admissionForm").addEventListener("submit", function(e){
+    e.preventDefault();
+
+    let student = {
+        name: document.getElementById("name").value.trim(),
+        email: document.getElementById("email").value.trim(),
+        mobile: document.getElementById("mobile").value.trim(),
+        course: document.getElementById("course").value,
+        address: document.getElementById("address").value.trim()
+    };
+
+    if(student.course === ""){
+        alert("Please select course ❌");
+        return;
+    }
+
+    let oldData = JSON.parse(localStorage.getItem("students")) || [];
+    oldData.push(student);
+
+    localStorage.setItem("students", JSON.stringify(oldData));
+
+    alert("Application Submitted Successfully ✅");
+
+    this.reset();
+});
+</script>
+
+</body>
+</html>
